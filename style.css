@@ -573,6 +573,16 @@ h3 {
   background: #fbfdfe;
 }
 
+.news-item.quiet-update {
+  border-color: #e3eaf0;
+  background: #fff;
+}
+
+.news-item.quiet-update summary span {
+  color: #52687b;
+  font-weight: 600;
+}
+
 /* Keep archived highlight pages available while showing only the latest notice. */
 .news-item:has(a[href*="weekly-highlights/"]):not(:has(a[href*="weekly-highlight-2026-12-13.html"])) {
   display: none;
