@@ -2,15 +2,16 @@ const navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector(".site-nav");
 
 const sitePath = window.location.pathname;
-const siteRoot = sitePath.includes("/tools/") ? "../../" : sitePath.includes("/events/") || sitePath.includes("/weekly-highlights/") || sitePath.includes("/contact/") || sitePath.includes("/AIP_Diagnosis/") ? "../" : "";
-const pageType = sitePath.includes("/events/") ? "event" : sitePath.includes("/weekly-highlights/") ? "highlight" : sitePath.includes("/contact/") ? "contact" : "home";
+const siteRoot = sitePath.includes("/tools/") ? "../../" : sitePath.includes("/events/") || sitePath.includes("/weekly-highlights/") || sitePath.includes("/contact/") || sitePath.includes("/AIP_Diagnosis/") || sitePath.includes("/videos-papers/") ? "../" : "";
+const pageType = sitePath.includes("/events/") ? "event" : sitePath.includes("/weekly-highlights/") ? "highlight" : sitePath.includes("/contact/") ? "contact" : sitePath.includes("/videos-papers/") ? "videos" : "home";
 
 if (siteNav) {
   const navItems = [
     ["Home", `${siteRoot}index.html#home`, pageType === "home"],
     ["Highlight", `${siteRoot}weekly-highlights/weekly-highlight-2026-12-13.html`, pageType === "highlight"],
     ["Event", pageType === "event" ? "index.html" : `${siteRoot}events/index.html`, pageType === "event"],
-    ["Contact", `${siteRoot}index.html#contact`, pageType === "contact"],
+    ["Videos", `${siteRoot}videos-papers/index.html`, pageType === "videos"],
+    ["CONTACT", `${siteRoot}index.html#contact`, pageType === "contact"],
   ];
 
   siteNav.replaceChildren(...navItems.map(([label, href, active]) => {

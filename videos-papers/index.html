@@ -15,9 +15,15 @@
     .resource-hero .eyebrow{margin:0 0 6px;color:#bfe8ee}
     .resource-hero h1{margin:0;font-size:clamp(1.8rem,4vw,3rem);line-height:1.25;color:#fff}
     .resource-hero .en{margin:8px 0 0;color:#d8edf1}
+    .channel-panel{margin-top:20px;padding:20px;background:#f4f8fa;border:1px solid var(--line);border-radius:8px}
+    .channel-panel h2{margin:0 0 12px;font-size:1.15rem;color:var(--navy)}
+    .channel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .channel-link{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid #b8d3dc;border-radius:8px;background:#e8f5f8;color:var(--navy);box-shadow:0 5px 12px rgba(23,57,92,.12);font-weight:700;transition:transform 160ms ease,box-shadow 160ms ease,background 160ms ease}
+    .channel-link:hover{background:#d5eef2;box-shadow:0 9px 18px rgba(23,57,92,.18);transform:translateY(-2px)}
+    .channel-link small{color:#52687b;font-size:.75rem;font-weight:500;line-height:1.35}
     .resource-card{margin-top:20px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px rgba(23,57,92,.08)}
     .resource-card h2{margin:0 0 12px;font-size:1.35rem}
-    .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#102c45;overflow:hidden;border-radius:6px}
+    .video-frame{position:relative;width:66.666%;max-width:100%;margin:0 auto;aspect-ratio:16/9;background:#102c45;overflow:hidden;border-radius:6px}
     .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     .video-fallback{margin:10px 0 0;font-size:.86rem}
     .local-video-link{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#fff;background:#18334d;font-weight:700;text-decoration:underline;text-underline-offset:4px}
@@ -31,14 +37,14 @@
     .paper-links li{padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:#f8fbfc}
     .paper-links a{font-weight:700;color:var(--blue)}
     .paper-links small{display:block;margin-top:4px;color:#52687b}
-    @media(max-width:760px){.resource-page{padding:64px 12px 40px}.resource-card{padding:16px}.resource-hero{padding:22px 18px}}
+    @media(max-width:760px){.resource-page{padding:64px 12px 40px}.resource-card{padding:16px}.resource-hero{padding:22px 18px}.video-frame{width:100%}.channel-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
   <header class="site-header">
     <a class="brand" href="../index.html#home" aria-label="Home"><img class="brand-logo" src="../assets/tokai-gastro-logo.png?v=20260716" alt="Tokai University Gastroenterology"><span><span class="brand-ja">東海大学医学部消化器内科胆膵班</span><span class="brand-en">Tokai University School of Medicine, Biliary-Pancreatic Clinical Group</span></span></a>
     <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="site-nav" aria-label="Primary navigation"><a href="../index.html#home">Home</a><a href="../weekly-highlights/weekly-highlight-2026-12-13.html">Highlight</a><a href="../events/">Event</a><a href="../index.html#members">PI</a><a href="../index.html#activity">Activity</a><a href="../index.html#tools">Tools</a><a href="index.html" class="active" aria-current="page">学習用動画 / Videos</a><a href="../index.html#publications">Publications</a><a href="../index.html#contact">Contact</a></nav>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="../index.html#home">Home</a><a href="../weekly-highlights/weekly-highlight-2026-12-13.html">Highlight</a><a href="../events/">Event</a><a href="index.html" class="active" aria-current="page">Videos</a><a href="../index.html#contact">CONTACT</a></nav>
     <a class="header-instagram" href="https://www.instagram.com/tokai_pancreatobiliary_team/" target="_blank" rel="noopener" aria-label="胆膵班Instagramを開く" title="胆膵班Instagram">
       <img class="header-instagram-icon" src="../assets/instagram-icon.png?v=20261219-2" alt="Instagram">
       <span>Instagram</span>
@@ -49,12 +55,24 @@
       <p class="eyebrow">Useful Resources</p>
       <h1>胆膵疾患の勉強のために有用な動画</h1>
       <p class="en">Useful Videos for Learning Pancreatobiliary Diseases</p>
-      <p class="highlight-notice">YouTube公式ヘルプを参照し、YouTubeが提供する埋め込み機能を利用しています。動画の表示・再生はYouTubeの仕様に依存します。<a href="https://support.google.com/youtube/answer/171780?hl=ja" target="_blank" rel="noopener">YouTube公式ヘルプ</a></p>
+      <p class="highlight-notice">YouTube公式ヘルプを参照し、公式の埋め込みツールを使用しています。</p>
+    </section>
+
+    <section class="channel-panel" aria-labelledby="recommended-channels">
+      <h2 id="recommended-channels">特に勉強になるYouTubeチャンネル / Recommended Channels</h2>
+      <div class="channel-grid">
+        <a class="channel-link" href="https://www.youtube.com/@videogiejournal7916" target="_blank" rel="noopener">VideoGIE Journal<small>Endoscopy and VideoGIE</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@shyamvaradarajulu7464" target="_blank" rel="noopener">Shyam Varadarajulu<small>EUS and advanced endoscopy</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@KennethBinmoeller" target="_blank" rel="noopener">Kenneth Binmoeller<small>Interventional endoscopy</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@hitec-course/videos" target="_blank" rel="noopener">HiTEC Course<small>Hands-on endoscopy education</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@EuroEus" target="_blank" rel="noopener">EuroEUS<small>過去のEuroEUSアーカイブ</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@euschannel4146" target="_blank" rel="noopener">EUS Channel<small>とても有名なEUS学習チャンネル</small></a>
+        <a class="channel-link" href="https://www.youtube.com/@hongkongsocietyofdigestive7294" target="_blank" rel="noopener">Hong Kong Society of Digestive Endoscopy<small>香港ライブ講演のアーカイブ</small></a>
+      </div>
     </section>
 
     <section class="resource-card">
-      <h2>学習用動画</h2>
-      <h3>（1）EUSでの肝臓の観察　重要です</h3>
+      <h3>（1）EUSでの肝臓の観察（視聴推奨）</h3>
       <div class="video-frame">
         <iframe src="https://www.youtube.com/embed/zWKjpfcg97c" title="A station-wise approach to liver anatomy for linear EUS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
@@ -69,18 +87,27 @@
     </section>
 
     <section class="resource-card">
-      <h2>学習用動画</h2>
-      <h3>（2）EUSコイリングのやり方（Rizwan Ahamed, MD, DMの報告）</h3>
+      <h2>VideoGIEのとても興味深い最近の報告</h2>
+      <h3>（1）ICGを用いた胆管走行を同定する動物実験</h3>
       <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/iifVuDyhTek" title="EUSコイリングのやり方（Rizwan Ahamed, MD, DMの報告）" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/voQUn_D1vcM?list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" title="ICGを用いた胆管走行を同定する動物実験" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=iifVuDyhTek" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <p class="resource-note">EUSコイリングの手技を学ぶための動画です。実施にあたっては、適応、使用デバイス、合併症対策、施設の手順を確認してください。</p>
-      <p class="resource-note en">This video demonstrates an EUS-guided coiling technique. Review indications, devices, complication management, and local protocols before performing the procedure.</p>
+      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=voQUn_D1vcM&amp;list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+      <p class="resource-note">ICGを用いて胆管の走行を同定する研究報告です。胆道解剖の理解や、今後の臨床応用を考えるうえで興味深い内容です。</p>
+      <p class="resource-note en">This report explores ICG-based identification of bile duct anatomy in an animal study and offers an interesting perspective on biliary imaging and future clinical applications.</p>
     </section>
 
     <section class="resource-card">
-      <h2>学習用動画</h2>
+      <h3>（2）EUS-HGSのTIPS</h3>
+      <div class="video-frame">
+        <iframe src="https://www.youtube.com/embed/KkQDjvyfmso" title="EUS-HGSのTIPS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=KkQDjvyfmso" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+      <p class="resource-note">EUS-HGSの手技を学ぶための動画です。実際の診療では、適応、穿刺ルート、デバイス、合併症対策を確認してください。</p>
+      <p class="resource-note en">This video provides practical tips for EUS-guided hepaticogastrostomy. Review indications, access route, devices, and complication management before performing the procedure.</p>
+    </section>
+
+    <section class="resource-card">
       <h3>（3）オリンパスの結石破砕装置BMLの準備が苦手な方に</h3>
       <div class="video-frame">
         <iframe src="https://www.youtube.com/embed/5Q-Vv6hmLNg" title="オリンパスの結石破砕装置BMLの準備が苦手な方に" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -91,7 +118,6 @@
     </section>
 
     <section class="resource-card">
-      <h2>学習用動画</h2>
       <h3>（4）結石採石具の嵌頓時の対応</h3>
       <div class="video-frame">
         <iframe src="https://www.youtube.com/embed/1cHcXn-Tbhs" title="結石採石具の嵌頓時の対応" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
