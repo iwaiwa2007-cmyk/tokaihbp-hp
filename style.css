@@ -220,6 +220,18 @@ p {
   }
 }
 
+.site-header .header-instagram {
+  padding: 0;
+  border: 0;
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.header-instagram > span {
+  display: none;
+}
+
 .header-instagram:hover {
   border-color: var(--blue);
   background: #f4f8fa;
