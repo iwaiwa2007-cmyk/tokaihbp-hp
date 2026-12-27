@@ -2,8 +2,8 @@ const navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector(".site-nav");
 
 const sitePath = window.location.pathname;
-const siteRoot = sitePath.includes("/tools/") ? "../../" : sitePath.includes("/events/") || sitePath.includes("/weekly-highlights/") || sitePath.includes("/contact/") || sitePath.includes("/AIP_Diagnosis/") || sitePath.includes("/videos-papers/") ? "../" : "";
-const pageType = sitePath.includes("/events/") ? "event" : sitePath.includes("/weekly-highlights/") ? "highlight" : sitePath.includes("/contact/") ? "contact" : sitePath.includes("/videos-papers/") ? "videos" : "home";
+const siteRoot = new URL(".", document.currentScript.src).href;
+const pageType = sitePath.includes("/events/") ? "event" : sitePath.includes("/weekly-highlights/") ? "highlight" : sitePath.includes("/contact/") ? "contact" : sitePath.includes("/videos-papers/") ? "videos" : sitePath.includes("/guidelines/") ? "guidelines" : "home";
 
 if (siteNav) {
   const navItems = [
@@ -12,6 +12,7 @@ if (siteNav) {
     ["Event", pageType === "event" ? "index.html" : `${siteRoot}events/index.html`, pageType === "event"],
     ["Videos", `${siteRoot}videos-papers/index.html`, pageType === "videos"],
     ["CONTACT", `${siteRoot}index.html#contact`, pageType === "contact"],
+    ["GUIDELINE", `${siteRoot}guidelines/index.html`, pageType === "guidelines"],
   ];
 
   siteNav.replaceChildren(...navItems.map(([label, href, active]) => {
