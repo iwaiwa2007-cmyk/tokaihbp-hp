@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Glasgow Coma Scale">
+  <rect x="10" y="14" width="76" height="68" rx="10" fill="#e8f5f8"/>
+  <circle cx="48" cy="39" r="14" fill="#fff" stroke="#17395c" stroke-width="4"/>
+  <path d="M26 70c2-12 10-18 22-18s20 6 22 18" fill="#fff" stroke="#17395c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M41 37h3M52 37h3M44 45h8" fill="none" stroke="#c38d25" stroke-width="3" stroke-linecap="round"/>
+  <path d="M66 24v9M61.5 28.5h9" fill="none" stroke="#c38d25" stroke-width="3" stroke-linecap="round"/>
+</svg>
