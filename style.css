@@ -355,10 +355,14 @@ p {
 }
 
 @media (min-width: 921px) {
-  main > .whats-new,
-  main > #publications {
+  main > .board-section {
+    /* Half the content width plus the container's outer gutter. */
+    width: min(100%, calc(1120px / 2 + 18px));
     height: 560px;
   }
+
+  main > .whats-new { justify-self: end; }
+  main > #publications { justify-self: start; }
 }
 
 /* Keep the home hero compact and let the background illustration breathe. */
