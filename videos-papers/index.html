@@ -21,11 +21,56 @@
     .channel-link{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid #b8d3dc;border-radius:8px;background:#e8f5f8;color:var(--navy);box-shadow:0 5px 12px rgba(23,57,92,.12);font-weight:700;transition:transform 160ms ease,box-shadow 160ms ease,background 160ms ease}
     .channel-link:hover{background:#d5eef2;box-shadow:0 9px 18px rgba(23,57,92,.18);transform:translateY(-2px)}
     .channel-link small{color:#52687b;font-size:.75rem;font-weight:500;line-height:1.35}
-    .resource-card{margin-top:20px;padding:24px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px rgba(23,57,92,.08)}
-    .resource-card h2{margin:0 0 12px;font-size:1.35rem}
+    .video-list { display: grid; gap: 8px; margin-top: 14px; }
+    .video-group { min-width: 0; --tint: #edf0f3; --accent: #586675; }
+    .video-group.anatomy { --tint: #f1ecfa; --accent: #735599; }
+    .video-group.biliary { --tint: #e5f5ec; --accent: #32735c; }
+    .video-group h3 { font-size: .95rem; margin: 16px 0 6px; color: var(--accent); }
+    .video-group summary {
+      display: flex;
+      align-items: center;
+      padding-block: 6px;
+      gap: 12px;
+      padding-inline: 12px;
+      border-left: 4px solid var(--accent);
+      color: var(--navy);
+      background: var(--tint);
+      list-style: none;
+      cursor: pointer;
+    }
+    .video-group summary::-webkit-details-marker { display: none; }
+    .video-icon {
+      flex: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #05245c;
+      fill: white;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .video-group summary h2 { flex: 1; min-width: 0; text-wrap: balance; }
+    .video-group summary:hover { filter: brightness(.96); }
+    .video-group h2 { margin: 0; font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
+    .video-group summary::after {
+      content: "";
+      flex: 0 0 28px;
+      height: 28px;
+      border-radius: 6px;
+      background: linear-gradient(white, white) center / 16px 2px no-repeat,
+                  linear-gradient(white, white) center / 2px 16px no-repeat var(--accent);
+    }
+    .video-group[open] summary::after { background-size: 16px 2px, 0 0; }
+    .video-group.journal { --accent:#17657b; --tint:#e7f4f8; }
+    .video-group summary:focus-visible { outline: 2px solid var(--accent); }
+    .resource-card { padding: 12px 16px 20px; overflow-wrap: anywhere; }
+    .paper-links a { display:block; padding:12px 14px; font-size:.95rem; }
+    .paper-links a:hover,.paper-links a:focus-visible { background:#e8f5f8; }
+    .paper-links small { font-weight:500; }
+    @media(max-width:760px){.video-group summary{gap:8px;padding-inline:8px}.video-icon{width:30px;height:30px}}
     .video-frame{position:relative;width:66.666%;max-width:100%;margin:0 auto;aspect-ratio:16/9;background:#102c45;overflow:hidden;border-radius:6px}
     .video-frame iframe,.video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .resource-note + h3,.video-paper-reference + h3{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+    .video-frame + h3,.resource-note + h3,.video-paper-reference + h3{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
     .video-fallback{margin:10px 0 0;font-size:.86rem}
     .local-video-link{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#fff;background:#18334d;font-weight:700;text-decoration:underline;text-underline-offset:4px}
     .video-paper-reference{margin-top:16px;padding:14px 16px;border-left:4px solid #1f8aa5;background:#eef5f7}
@@ -35,7 +80,7 @@
     .reference-meta{font-size:.86rem;color:#52687b}
     .resource-note{margin:14px 0 0;color:#52687b;font-size:.92rem}
     .paper-links{display:grid;gap:10px;margin:0;padding:0;list-style:none}
-    .paper-links li{padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:#f8fbfc}
+    .paper-links li{border:1px solid var(--line);border-radius:6px;background:#f8fbfc}
     .paper-links a{font-weight:700;color:var(--blue)}
     .paper-links small{display:block;margin-top:4px;color:#52687b}
     @media(max-width:760px){.resource-page{padding:64px 12px 40px}.resource-card{padding:16px}.resource-hero{padding:22px 18px}.video-frame{width:100%}.channel-grid{grid-template-columns:1fr}}
@@ -73,104 +118,209 @@
       </div>
     </section>
 
-    <section class="resource-card">
-      <h3>（1）EUSでの肝臓の観察（視聴推奨）</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/zWKjpfcg97c" title="A station-wise approach to liver anatomy for linear EUS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=zWKjpfcg97c" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <div class="video-paper-reference">
-        <p class="reference-label">動画掲載論文 / Article featured in the video</p>
-        <p><a href="https://doi.org/10.1016/j.vgie.2025.06.006" target="_blank" rel="noopener">A station-wise approach to liver anatomy for linear EUS</a></p>
-        <p class="reference-meta">VideoGIE. 2025;10(11). DOI: <a href="https://doi.org/10.1016/j.vgie.2025.06.006" target="_blank" rel="noopener">10.1016/j.vgie.2025.06.006</a></p>
-      </div>
-      <p class="resource-note">Linear EUSで肝臓の解剖を理解するための学習用動画です。観察部位を順序立てて確認し、実際の診療では適応、前処置、合併症対策、施設ごとの運用も確認してください。</p>
-      <p class="resource-note en">This educational video presents a station-wise approach to liver anatomy using linear EUS. In practice, also consider indications, preparation, complications, and local protocols.</p>
-    </section>
+    <div class="video-list">
+      <details class="video-group anatomy">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 24Q24 1 41 24Q24 47 7 24Z"/><circle cx="24" cy="24" r="8" fill="#05245c"/><circle cx="24" cy="24" r="4"/></svg>
+          <h2>EUS観察・解剖 / EUS Anatomy</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>EUSでの肝臓の観察（視聴推奨）</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/zWKjpfcg97c" title="A station-wise approach to liver anatomy for linear EUS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=zWKjpfcg97c" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://doi.org/10.1016/j.vgie.2025.06.006" target="_blank" rel="noopener">A station-wise approach to liver anatomy for linear EUS</a></p>
+            <p class="reference-meta">VideoGIE. 2025;10(11). DOI: <a href="https://doi.org/10.1016/j.vgie.2025.06.006" target="_blank" rel="noopener">10.1016/j.vgie.2025.06.006</a></p>
+          </div>
+          <p class="resource-note">Linear EUSで肝臓の解剖を理解するための学習用動画です。観察部位を順序立てて確認し、実際の診療では適応、前処置、合併症対策、施設ごとの運用も確認してください。</p>
+          <p class="resource-note en">This educational video presents a station-wise approach to liver anatomy using linear EUS. In practice, also consider indications, preparation, complications, and local protocols.</p>
+          <h3>膵管の走行バリエーションをEUSで観察</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="none" aria-label="膵管の走行バリエーションをEUSで観察" src="https://ars.els-cdn.com/content/image/1-s2.0-S2468448117301169-mmc1.mp4"></video>
+          </div>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6016520/" target="_blank" rel="noopener">Compilation of curvilinear-array EUS imaging demonstrating variant pancreatic ductal anatomy with radiologic corroboration and motion animation ↗</a></p>
+            <p class="reference-meta">Franco MC et al. VideoGIE. 2017;2(10):268–269. DOI: <a href="https://doi.org/10.1016/j.vgie.2017.06.006" target="_blank" rel="noopener">10.1016/j.vgie.2017.06.006</a></p>
+            <p class="reference-meta">動画：© American Society for Gastrointestinal Endoscopy / Elsevier（<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>）</p>
+          </div>
+        </div>
+      </details>
 
-    <section class="resource-card">
-      <h2>e-Videoでの興味深い最近の報告</h2>
-      <h3>（1）胆管挿管困難症例への乳頭部のコールドパピレクトミー</h3>
-      <div class="video-frame">
-        <iframe src="https://start.video-stream-hosting.de/player.html?serverapp=tvg-vod&amp;streamname=opn/cs/26/8/29451117-1d7c38c5.smil&amp;bgimage=https://www.thieme-connect.de/media.jpg&amp;untertitelAutoaktiv=0&amp;websitelang=en" title="胆管挿管困難症例への乳頭部のコールドパピレクトミー" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.thieme-connect.de/products/ejournals/abstract/10.1055/a-2944-3526" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
-      <div class="video-paper-reference">
-        <p class="reference-label">動画掲載論文 / Article featured in the video</p>
-        <p><a href="https://www.thieme-connect.de/products/ejournals/abstract/10.1055/a-2944-3526" target="_blank" rel="noopener">A novel strategy for difficult biliary cannulation using cold resection of the oral protrusion before needle-knife precutting</a></p>
-        <p class="reference-meta">Endoscopy. 2026;58(S 04):E988-E990. DOI: <a href="https://doi.org/10.1055/a-2944-3526" target="_blank" rel="noopener">10.1055/a-2944-3526</a></p>
-      </div>
-      <p class="resource-note">以前から胆管挿管が困難な症例に対して乳頭部を切開する方法が検討されてきましたが、コールドで乳頭部を切除して胆管壁を露出させるという発想はとても興味深い報告です。出血リスクなども含め、適応と安全性を十分に検討する必要があります。</p>
+      <details class="video-group biliary">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 12l11 10 12-10M23 22v15M17 10v6m12-6v6M38 35h-4q-6 0-6-7v-4" fill="none" stroke="white" stroke-width="3.5"/></svg>
+          <h2>ERCP・胆管挿管 / Biliary Cannulation</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>Access fistulotomyのコツ</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/prAW8gMJ9rk" title="Access fistulotomy: technical tips for success" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7806498/" target="_blank" rel="noopener">Access fistulotomy: technical tips for success ↗</a></p>
+            <p class="reference-meta">Magulick JP et al. VideoGIE. 2021;6(1):49–53. DOI: <a href="https://doi.org/10.1016/j.vgie.2020.10.005" target="_blank" rel="noopener">10.1016/j.vgie.2020.10.005</a></p>
+            <p class="reference-meta"><a href="https://www.youtube.com/watch?v=prAW8gMJ9rk" target="_blank" rel="noopener">VideoGIE Journal 公式YouTube ↗</a></p>
+          </div>
+          <h3>経乳頭的胆嚢ドレナージのコツ / VideoGIE</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/WGQewCehgm8" title="経乳頭的胆嚢ドレナージのコツ / VideoGIE" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=WGQewCehgm8" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+          <p class="video-fallback"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10665532/" target="_blank" rel="noopener">原著：Tips and tricks for endoscopic transpapillary gallbladder drainage ↗</a></p>
+        </div>
+      </details>
 
-      <h3>（2）難治性十二指腸静脈瘤に対するEUS下コイリングと硬化療法</h3>
-      <div class="video-frame">
-        <video controls playsinline preload="metadata" aria-label="難治性十二指腸静脈瘤に対するEUS下コイリングとシアノアクリレート注入">
-          <source src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f546/13331707/c8c87305b486/28763058-2e58f329-pmcvs_normal.mp4" type="video/mp4">
-        </video>
-      </div>
-      <p class="video-fallback"><a href="https://www.thieme-connect.com/products/ejournals/html/10.1055/a-2876-1772" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
-      <div class="video-paper-reference">
-        <p class="reference-label">動画掲載論文 / Article featured in the video</p>
-        <p><a href="https://www.thieme-connect.com/products/ejournals/html/10.1055/a-2876-1772" target="_blank" rel="noopener">Endoscopic hybrid treatment for refractory duodenal varices using endoscopic ultrasound–guided coil deployment and cyanoacrylate injection</a></p>
-        <p class="reference-meta">Maruyama H et al. Endoscopy. 2026;58(S 04):E749-E750. DOI: <a href="https://doi.org/10.1055/a-2876-1772" target="_blank" rel="noopener">10.1055/a-2876-1772</a></p>
-        <p class="reference-meta">動画：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13331707/#ME2026-04-7409-EV-0004" target="_blank" rel="noopener">PubMed Central, Video 1</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）</p>
-      </div>
+      <details class="video-group biliary">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M16 8q5 5 1 11C3 32 15 43 24 37c7-5 3-12-1-18q1-8-2-11Z"/><g fill="#05245c"><circle cx="16" cy="29" r="3"/><circle cx="22" cy="33" r="2.6"/><circle cx="22" cy="25" r="2"/></g><path d="M31 13l6 6m0-6-6 6" fill="none" stroke="white" stroke-width="3.5"/></svg>
+          <h2>結石除去・トラブル対応 / Stone Extraction</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>（1）オリンパスの結石破砕装置BMLの準備が苦手な方に</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/5Q-Vv6hmLNg" title="オリンパスの結石破砕装置BMLの準備が苦手な方に" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>（2）結石採石具の嵌頓時の対応</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/1cHcXn-Tbhs" title="結石採石具の嵌頓時の対応" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </details>
 
-      <h3>（3）孤立性胃静脈瘤に対する血管造影（DSA）併用EUS下血管内治療</h3>
-      <div class="video-frame">
-        <video controls playsinline preload="metadata" aria-label="孤立性胃静脈瘤に対する血管造影併用EUS下血管内治療">
-          <source src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/19d5/12948615/1d5f78ebcef7/27930616-ed50d81a-pmcvs_normal.mp4" type="video/mp4">
-        </video>
-      </div>
-      <p class="video-fallback"><a href="https://www.thieme-connect.com/products/ejournals/abstract/10.1055/a-2792-9487" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
-      <div class="video-paper-reference">
-        <p class="reference-label">動画掲載論文 / Article featured in the video</p>
-        <p><a href="https://www.thieme-connect.com/products/ejournals/abstract/10.1055/a-2792-9487" target="_blank" rel="noopener">Endoscopic ultrasound guided vascular intervention with digital subtraction angiography for isolated gastric varices: report of a video case</a></p>
-        <p class="reference-meta">Nagashima K et al. Endoscopy. 2026;58(S 01):E332-E333. DOI: <a href="https://doi.org/10.1055/a-2792-9487" target="_blank" rel="noopener">10.1055/a-2792-9487</a></p>
-        <p class="reference-meta">動画：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948615/#ME_Ref221195118" target="_blank" rel="noopener">PubMed Central, Video 1</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）</p>
-      </div>
-    </section>
+      <details class="video-group biliary">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24Q7 11 19 11l20 4Q38 24 24 24L12 32Q6 35 6 24"/><path d="M22 18v13q0 6 7 6h7" fill="none" stroke="white" stroke-width="3.5"/></svg>
+          <h2>EUS下胆道ドレナージ / EUS-BD・HGS</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>EUS-HGSのTIPS</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/KkQDjvyfmso" title="EUS-HGSのTIPS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=KkQDjvyfmso" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+          <p class="resource-note">EUS-HGSの手技を学ぶための動画です。実際の診療では、適応、穿刺ルート、デバイス、合併症対策を確認してください。</p>
+          <p class="resource-note en">This video provides practical tips for EUS-guided hepaticogastrostomy. Review indications, access route, devices, and complication management before performing the procedure.</p>
+        </div>
+      </details>
 
-    <section class="resource-card">
-      <h2>VideoGIEのとても興味深い最近の報告</h2>
-      <h3>（1）ICGを用いた胆管走行を同定する動物実験</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/voQUn_D1vcM?list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" title="ICGを用いた胆管走行を同定する動物実験" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=voQUn_D1vcM&amp;list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <p class="resource-note">ICGを用いて胆管の走行を同定する研究報告です。胆道解剖の理解や、今後の臨床応用を考えるうえで興味深い内容です。</p>
-      <p class="resource-note en">This report explores ICG-based identification of bile duct anatomy in an animal study and offers an interesting perspective on biliary imaging and future clinical applications.</p>
-    </section>
+      <details class="video-group biliary">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M16 8q5 5 1 11C3 32 15 43 24 37c7-5 3-12-1-18q1-8-2-11Z"/><path d="M20 28h12q5 0 5-6v-6" fill="none" stroke="white" stroke-width="3.5"/></svg>
+          <h2>EUS下胆嚢ドレナージ / EUS-GBD</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>EUS下胆嚢ドレナージ / Florida Live EUS（Shyam Varadarajulu）</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/NG3KxWr7b9s" title="EUS下胆嚢ドレナージ / Florida Live EUS（Shyam Varadarajulu）" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=NG3KxWr7b9s" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+          <h3>虚脱した胆嚢へのアプローチ</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="none" aria-label="虚脱した胆嚢へのアプローチ" src="https://ars.els-cdn.com/content/image/1-s2.0-S246844811730111X-mmc1.mp4"></video>
+          </div>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5993184/" target="_blank" rel="noopener">In “hot” pursuit of an evasive gallbladder ↗</a></p>
+            <p class="reference-meta">Mejía Pérez et al. VideoGIE. 2017;2(10):264–265. DOI: <a href="https://doi.org/10.1016/j.vgie.2017.06.001" target="_blank" rel="noopener">10.1016/j.vgie.2017.06.001</a></p>
+            <p class="reference-meta">動画：© American Society for Gastrointestinal Endoscopy / Elsevier（<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>）</p>
+          </div>
+          <h3>EUS-GBD後の再介入</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="none" aria-label="EUS-GBD後の再介入" src="https://ars.els-cdn.com/content/image/1-s2.0-S2468448123001261-mmc1.mp4"></video>
+          </div>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10665214/" target="_blank" rel="noopener">Full metal jacket: salvage of EUS-guided gallbladder drainage ↗</a></p>
+            <p class="reference-meta">Platt et al. VideoGIE. 2023;8(11):446–449. DOI: <a href="https://doi.org/10.1016/j.vgie.2023.07.013" target="_blank" rel="noopener">10.1016/j.vgie.2023.07.013</a></p>
+            <p class="reference-meta">動画：© American Society for Gastrointestinal Endoscopy / Elsevier（<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>）</p>
+          </div>
+          <h3>抗凝固療法を要する患者でのEUS-GBDの安全性</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="none" aria-label="抗凝固療法を要する患者でのEUS-GBDの安全性" src="https://ars.els-cdn.com/content/image/1-s2.0-S2468448120302356-mmc1.mp4"></video>
+          </div>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7572616/" target="_blank" rel="noopener">Safety of EUS-guided gallbladder drainage using a lumen-apposing metal stent in patients requiring anticoagulation ↗</a></p>
+            <p class="reference-meta">Vozzo et al. VideoGIE. 2020;5(10):500–503.e1. DOI: <a href="https://doi.org/10.1016/j.vgie.2020.07.009" target="_blank" rel="noopener">10.1016/j.vgie.2020.07.009</a></p>
+            <p class="reference-meta">動画：© American Society for Gastrointestinal Endoscopy / Elsevier（<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>）</p>
+          </div>
+          <h3>関連文献 / References</h3>
+          <ul class="paper-links">
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7903569/" target="_blank" rel="noopener">EUS-GBDの手技に関する総説 ↗<small>Endoscopic ultrasound-guided gallbladder drainage: a technical review</small></a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12829683/" target="_blank" rel="noopener">i-EUS国際コンセンサス（2025年） ↗<small>適応・デバイス選択・長期管理｜The i-EUS consensus on EUS-guided gallbladder drainage</small></a></li>
+          </ul>
+        </div>
+      </details>
 
-    <section class="resource-card">
-      <h3>（2）EUS-HGSのTIPS</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/KkQDjvyfmso" title="EUS-HGSのTIPS" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=KkQDjvyfmso" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <p class="resource-note">EUS-HGSの手技を学ぶための動画です。実際の診療では、適応、穿刺ルート、デバイス、合併症対策を確認してください。</p>
-      <p class="resource-note en">This video provides practical tips for EUS-guided hepaticogastrostomy. Review indications, access route, devices, and complication management before performing the procedure.</p>
-    </section>
+      <details class="video-group journal">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 10h16l6 6v22H13ZM28 10v8h7M18 24h12M18 30h8" fill="none" stroke="white" stroke-width="3.5"/></svg>
+          <h2>Endoscopy E-Videosの注目報告</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>（1）胆管挿管困難症例への乳頭部のコールドパピレクトミー</h3>
+          <div class="video-frame">
+            <iframe src="https://start.video-stream-hosting.de/player.html?serverapp=tvg-vod&amp;streamname=opn/cs/26/8/29451117-1d7c38c5.smil&amp;bgimage=https://www.thieme-connect.de/media.jpg&amp;untertitelAutoaktiv=0&amp;websitelang=en" title="胆管挿管困難症例への乳頭部のコールドパピレクトミー" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.thieme-connect.de/products/ejournals/abstract/10.1055/a-2944-3526" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://www.thieme-connect.de/products/ejournals/abstract/10.1055/a-2944-3526" target="_blank" rel="noopener">A novel strategy for difficult biliary cannulation using cold resection of the oral protrusion before needle-knife precutting</a></p>
+            <p class="reference-meta">Endoscopy. 2026;58(S 04):E988-E990. DOI: <a href="https://doi.org/10.1055/a-2944-3526" target="_blank" rel="noopener">10.1055/a-2944-3526</a></p>
+          </div>
+          <p class="resource-note">以前から胆管挿管が困難な症例に対して乳頭部を切開する方法が検討されてきましたが、コールドで乳頭部を切除して胆管壁を露出させるという発想はとても興味深い報告です。出血リスクなども含め、適応と安全性を十分に検討する必要があります。</p>
 
-    <section class="resource-card">
-      <h3>（3）オリンパスの結石破砕装置BMLの準備が苦手な方に</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/5Q-Vv6hmLNg" title="オリンパスの結石破砕装置BMLの準備が苦手な方に" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=5Q-Vv6hmLNg" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <p class="resource-note">オリンパスの結石破砕装置BMLの準備手順を確認するための動画です。実際の使用時は、添付文書、施設の手順、担当者の指導も確認してください。</p>
-      <p class="resource-note en">This video reviews preparation of the Olympus BML lithotripter. Always follow the instructions for use, local procedures, and guidance from trained staff.</p>
-    </section>
+          <h3>（2）難治性十二指腸静脈瘤に対するEUS下コイリングと硬化療法</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" aria-label="難治性十二指腸静脈瘤に対するEUS下コイリングとシアノアクリレート注入">
+              <source src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f546/13331707/c8c87305b486/28763058-2e58f329-pmcvs_normal.mp4" type="video/mp4">
+            </video>
+          </div>
+          <p class="video-fallback"><a href="https://www.thieme-connect.com/products/ejournals/html/10.1055/a-2876-1772" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://www.thieme-connect.com/products/ejournals/html/10.1055/a-2876-1772" target="_blank" rel="noopener">Endoscopic hybrid treatment for refractory duodenal varices using endoscopic ultrasound–guided coil deployment and cyanoacrylate injection</a></p>
+            <p class="reference-meta">Maruyama H et al. Endoscopy. 2026;58(S 04):E749-E750. DOI: <a href="https://doi.org/10.1055/a-2876-1772" target="_blank" rel="noopener">10.1055/a-2876-1772</a></p>
+            <p class="reference-meta">動画：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13331707/#ME2026-04-7409-EV-0004" target="_blank" rel="noopener">PubMed Central, Video 1</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）</p>
+          </div>
 
-    <section class="resource-card">
-      <h3>（4）結石採石具の嵌頓時の対応</h3>
-      <div class="video-frame">
-        <iframe src="https://www.youtube.com/embed/1cHcXn-Tbhs" title="結石採石具の嵌頓時の対応" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=1cHcXn-Tbhs" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
-      <p class="resource-note">結石採石具が嵌頓した場合の対応を学ぶための動画です。実際の対応では、患者さんの状態、使用器具、施設の手順を確認してください。</p>
-      <p class="resource-note en">This video reviews management when a stone retrieval device becomes impacted. In practice, assess the patient, the device, and your local protocol.</p>
-    </section>
+          <h3>（3）孤立性胃静脈瘤に対する血管造影（DSA）併用EUS下血管内治療</h3>
+          <div class="video-frame">
+            <video controls playsinline preload="metadata" aria-label="孤立性胃静脈瘤に対する血管造影併用EUS下血管内治療">
+              <source src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/19d5/12948615/1d5f78ebcef7/27930616-ed50d81a-pmcvs_normal.mp4" type="video/mp4">
+            </video>
+          </div>
+          <p class="video-fallback"><a href="https://www.thieme-connect.com/products/ejournals/abstract/10.1055/a-2792-9487" target="_blank" rel="noopener">Thieme公式ページで動画を見る ↗</a></p>
+          <div class="video-paper-reference">
+            <p class="reference-label">動画掲載論文 / Article featured in the video</p>
+            <p><a href="https://www.thieme-connect.com/products/ejournals/abstract/10.1055/a-2792-9487" target="_blank" rel="noopener">Endoscopic ultrasound guided vascular intervention with digital subtraction angiography for isolated gastric varices: report of a video case</a></p>
+            <p class="reference-meta">Nagashima K et al. Endoscopy. 2026;58(S 01):E332-E333. DOI: <a href="https://doi.org/10.1055/a-2792-9487" target="_blank" rel="noopener">10.1055/a-2792-9487</a></p>
+            <p class="reference-meta">動画：<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948615/#ME_Ref221195118" target="_blank" rel="noopener">PubMed Central, Video 1</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>）</p>
+          </div>
+        </div>
+      </details>
+
+      <details class="video-group journal">
+        <summary>
+          <svg class="video-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h28v20H10Z" fill="none" stroke="white" stroke-width="3.5"/><path d="M20 17l11 7-11 7Z"/></svg>
+          <h2>VideoGIEの注目報告</h2>
+        </summary>
+        <div class="resource-card">
+          <h3>ICGを用いた胆管走行を同定する動物実験</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/voQUn_D1vcM?list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" title="ICGを用いた胆管走行を同定する動物実験" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=voQUn_D1vcM&amp;list=PLZaP9CApbbFYRUqHrkNQU8Rp_S9oqZ2OP&amp;index=11" target="_blank" rel="noopener">YouTubeで動画を見る ↗</a></p>
+          <p class="resource-note">ICGを用いて胆管の走行を同定する研究報告です。胆道解剖の理解や、今後の臨床応用を考えるうえで興味深い内容です。</p>
+          <p class="resource-note en">This report explores ICG-based identification of bile duct anatomy in an animal study and offers an interesting perspective on biliary imaging and future clinical applications.</p>
+        </div>
+      </details>
+    </div>
   </main>
   <script>
     if (window.location.protocol === "file:") {
