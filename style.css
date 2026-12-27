@@ -801,8 +801,8 @@ h3 {
   width: 54px;
   height: 54px;
   overflow: hidden;
-  border-radius: 8px;
-  background: #e8f5f8;
+  border-radius: 50%;
+  background: #05245c;
   box-shadow: 0 5px 12px rgba(23, 57, 92, 0.16);
 }
 

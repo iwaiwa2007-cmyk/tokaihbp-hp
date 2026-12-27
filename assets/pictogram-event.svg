@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Events">
-  <rect x="10" y="14" width="76" height="68" rx="10" fill="#e8f5f8"/>
-  <rect x="22" y="24" width="52" height="50" rx="5" fill="#fff" stroke="#17395c" stroke-width="4"/>
-  <path d="M22 39h52M34 18v13M62 18v13" fill="none" stroke="#17395c" stroke-width="4" stroke-linecap="round"/>
-  <path d="M35 51h8M49 51h8M35 63h8M49 63h8" fill="none" stroke="#c38d25" stroke-width="5" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Events">
+  <circle cx="24" cy="24" r="24" fill="#05245c"/>
+  <g fill="white" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="10" y="12" width="28" height="25" rx="4"/>
+    <path stroke="white" stroke-width="4" fill="none" d="M17 10v5M31 10v5"/>
+    <path stroke="#05245c" stroke-width="3" fill="none" d="M10 19h28"/>
+    <circle fill="#05245c" cx="16" cy="25" r="2"/>
+    <circle fill="#05245c" cx="16" cy="31" r="2"/>
+    <circle fill="#05245c" cx="24" cy="25" r="2"/>
+    <circle fill="#05245c" cx="24" cy="31" r="2"/>
+    <circle fill="#05245c" cx="32" cy="25" r="2"/>
+    <circle fill="#05245c" cx="32" cy="31" r="2"/>
+  </g>
 </svg>
