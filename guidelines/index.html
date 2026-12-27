@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>最新の胆膵領域ガイドライン | 東海大学医学部消化器内科胆膵班</title>
+  <meta name="description" content="急性・慢性膵炎、ERCP後膵炎、IPMN・膵嚢胞、膵癌、胆道疾患などの国内外のガイドラインを疾患別に掲載しています。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://iwaiwa2007-cmyk.github.io/tokaihbp-hp/guidelines/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png?v=20260716">
+  <link rel="stylesheet" href="../style.css?v=20261218-1">
+  <style>
+    main.guideline-page { display: block; max-width: 1120px; margin: 0 auto; padding: 72px 20px 64px; color: var(--navy); }
+    .guideline-hero { padding: 28px; color: #fff; background: linear-gradient(120deg, #12304a, #17657b); }
+    .guideline-hero .eyebrow { margin: 0 0 6px; color: #bfe8ee; }
+    .guideline-hero h1 { margin: 0; color: #fff; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.25; }
+    .guideline-hero .en { margin: 8px 0 0; color: #d8edf1; }
+    .guideline-note { margin: 20px 0 0; padding: 12px 14px; border-left: 4px solid #d69b27; background: #fff7df; color: #52687b; font-size: .86rem; }
+    .guideline-list { display: grid; gap: 12px; margin-top: 20px; }
+    .guideline-group { min-width: 0; }
+    .guideline-group summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 14px;
+      border-left: 5px solid #c38d25;
+      color: var(--navy);
+      background: #f2f7f8;
+      list-style: none;
+      cursor: pointer;
+    }
+    .guideline-group summary::-webkit-details-marker { display: none; }
+    .guideline-group summary:hover { background: #e6f1f4; }
+    .guideline-group h2 { margin: 0; font-size: 1.25rem; overflow-wrap: anywhere; }
+    .guideline-group summary::after {
+      content: "";
+      flex: 0 0 32px;
+      height: 32px;
+      border-radius: 6px;
+      background: linear-gradient(white, white) center / 16px 2px no-repeat,
+                  linear-gradient(white, white) center / 2px 16px no-repeat var(--navy);
+    }
+    .guideline-group[open] summary::after { background-size: 16px 2px, 0 0; }
+    .guideline-links { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+    .guideline-links li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); border-radius: 6px; background: #fff; box-shadow: 0 5px 14px rgba(23, 57, 92, .06); }
+    .guideline-title { color: var(--navy); font-weight: 700; text-wrap: balance; }
+    .guideline-meta { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 4px; color: #52687b; font-size: .78rem; }
+    .guideline-meta span + span { position: relative; }
+    .guideline-meta span + span::before { content: "|"; position: absolute; left: -9px; color: #b1c1c9; }
+    .guideline-link-icon { display: inline-grid; width: 34px; height: 34px; place-items: center; border: 1px solid #b8d3dc; border-radius: 6px; color: #17395c; background: #e8f5f8; font-size: 1.1rem; font-weight: 800; text-decoration: none; box-shadow: 0 4px 10px rgba(23, 57, 92, .12); }
+    .guideline-link-icon:hover { color: #fff; background: #176b87; border-color: #176b87; }
+    .flag {
+      position: relative;
+      width: 44px;
+      aspect-ratio: 3 / 2;
+      border-radius: 7px;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 2px 4px #17395c30, 0 0 0 1px #17395c1a;
+    }
+    .flag svg { display: block; width: 100%; height: 100%; }
+    .flag::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(165deg, #fff8, #ffffff30 41%, transparent 43%, #11294912 85%, #ffffff38);
+      box-shadow: inset 0 1px 1px #fffc, inset 0 -2px 3px #10274822;
+    }
+    .guideline-title, .guideline-meta { overflow-wrap: anywhere; }
+    @media (max-width: 760px) {
+      main.guideline-page { padding: 64px 12px 40px; }
+      .guideline-hero { padding: 22px 18px; }
+      .guideline-links li { padding: 12px 10px; gap: 10px; }
+      .flag { width: 33px; border-radius: 5px; }
+      .guideline-meta { display: block; }
+      .guideline-meta span { display: block; }
+      .guideline-meta span + span::before { content: none; }
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <path id="star" d="M0-1 .225-.309 .951-.309 .363.118 .588.809 0 .382 -.588.809 -.363.118 -.951-.309 -.225-.309Z"/>
+      <g id="flag-jp"><circle cx="30" cy="20" r="12" fill="#bc002d"/></g>
+      <g id="flag-fr"><path fill="#002395" d="M0 0h20v40H0z"/><path fill="#ed2939" d="M40 0h20v40H40z"/></g>
+      <g id="flag-us">
+        <path stroke="#b31942" stroke-width="3.08" d="M0 1.54h60M0 7.69h60M0 13.85h60M0 20h60M0 26.15h60M0 32.31h60M0 38.46h60"/>
+        <rect width="27" height="21.54" fill="#21376b"/>
+        <pattern id="stars" width="4.5" height="4.8" patternUnits="userSpaceOnUse" x="0" y="0">
+          <use href="#star" transform="translate(2.25 1.2)" fill="white"/>
+          <use href="#star" transform="translate(0 3.6)" fill="white"/>
+          <use href="#star" transform="translate(4.5 3.6)" fill="white"/>
+        </pattern>
+        <rect x="1" width="25" height="21.54" fill="url(#stars)"/>
+      </g>
+      <g id="flag-gb">
+        <rect width="60" height="40" fill="#012169"/>
+        <path stroke="white" stroke-width="8" d="M0 0l60 40M0 40 60 0"/>
+        <path stroke="#c8102e" stroke-width="3" d="M-2 0l30 20M32 20 62 40M0 38l30-20M30 22 60 2"/>
+        <path stroke="white" stroke-width="13" d="M30 0v40M0 20h60"/>
+        <path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/>
+      </g>
+      <g id="flag-de">
+        <path d="M0 0h60v14H0z"/>
+        <path fill="#d00" d="M0 13.33h60v14H0z"/>
+        <path fill="#ffce00" d="M0 26.67h60V40H0z"/>
+      </g>
+      <g id="flag-pl"><path fill="#dc143c" d="M0 20h60v20H0z"/></g>
+      <g id="flag-es">
+        <rect width="60" height="40" fill="#aa151b"/>
+        <path fill="#f1bf00" d="M0 10h60v20H0z"/>
+        <path fill="#aa151b" d="M14 16h10v7q-5 6-10 0zM14 14l-1-4 4 2 2-3 2 3 4-2-1 4z"/>
+        <path fill="white" d="M19 16h5v5h-5zM14 21h5v5l-5-3z"/>
+      </g>
+      <g id="flag-kr">
+        <g transform="translate(30 20) rotate(33.69)">
+          <circle r="10" fill="#cd2e3a"/>
+          <path fill="#0047a0" d="M-10 0a10 10 0 0 0 20 0a5 5 0 0 0-10 0a5 5 0 0 1-10 0"/>
+          <path stroke="#111" stroke-width="1.6" d="M-20-5v10m2.5-10v10M-15-5v10M15-5v10m2.5-10v10M20-5v10"/>
+          <path stroke="white" d="M14 0h7"/>
+        </g>
+        <g transform="translate(30 20) rotate(-33.69)">
+          <path stroke="#111" stroke-width="1.6" d="M-20-5v10m2.5-10v10M-15-5v10M15-5v10m2.5-10v10M20-5v10"/>
+          <path stroke="white" d="M-18.5 0h2M14 0h2m3 0h2"/>
+        </g>
+      </g>
+      <g id="flag-cn" fill="#ffde00">
+        <rect width="60" height="40" fill="#de2910"/>
+        <use href="#star" transform="translate(10 10) scale(6)"/>
+        <use href="#star" transform="translate(20 4) rotate(59) scale(2)"/>
+        <use href="#star" transform="translate(24 8) rotate(82) scale(2)"/>
+        <use href="#star" transform="translate(24 14) rotate(106) scale(2)"/>
+        <use href="#star" transform="translate(20 18) rotate(129) scale(2)"/>
+      </g>
+      <g id="flag-eu" fill="#fc0">
+        <rect width="60" height="40" fill="#003399"/>
+        <use href="#star" transform="translate(30 20) rotate(0) translate(0 -13) rotate(0) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(30) translate(0 -13) rotate(-30) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(60) translate(0 -13) rotate(-60) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(90) translate(0 -13) rotate(-90) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(120) translate(0 -13) rotate(-120) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(150) translate(0 -13) rotate(-150) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(180) translate(0 -13) rotate(-180) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(210) translate(0 -13) rotate(-210) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(240) translate(0 -13) rotate(-240) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(270) translate(0 -13) rotate(-270) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(300) translate(0 -13) rotate(-300) scale(2.3)"/>
+        <use href="#star" transform="translate(30 20) rotate(330) translate(0 -13) rotate(-330) scale(2.3)"/>
+      </g>
+      <g id="flag-world">
+        <rect width="60" height="40" fill="#097689"/>
+        <g stroke="white" stroke-width="2" fill="none">
+          <circle cx="30" cy="20" r="15"/><ellipse cx="30" cy="20" rx="7" ry="15"/>
+          <path d="M15 20h30M17 12q13 5 26 0M17 28q13-5 26 0"/>
+        </g>
+      </g>
+    </defs>
+  </svg>
+  <header class="site-header">
+    <a class="brand" href="../index.html#home" aria-label="Home"><img class="brand-logo" src="../assets/tokai-gastro-logo.png?v=20260716" alt="Tokai University Gastroenterology"><span><span class="brand-ja">東海大学医学部消化器内科胆膵班</span><span class="brand-en">Tokai University School of Medicine, Biliary-Pancreatic Clinical Group</span></span></a>
+    <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="../index.html#home">Home</a><a href="../weekly-highlights/weekly-highlight-2026-12-27.html">Highlight</a><a href="../events/">Event</a><a href="../videos-papers/">Videos</a><a href="../index.html#contact">CONTACT</a></nav>
+    <a class="header-instagram" href="https://www.instagram.com/tokai_pancreatobiliary_team/" target="_blank" rel="noopener" aria-label="胆膵班Instagramを開く" title="胆膵班Instagram"><img class="header-instagram-icon" src="../assets/instagram-icon.png?v=20261219-2" alt="Instagram"><span>Instagram</span></a>
+  </header>
+  <main class="guideline-page">
+    <section class="guideline-hero">
+      <p class="eyebrow">GUIDELINES</p>
+      <h1>最新の胆膵領域ガイドライン</h1>
+      <p class="en">Latest Pancreatobiliary Guidelines</p>
+    </section>
+    <p class="guideline-note">疾患ごとに発行年の新しい順に掲載しています。旧版は改訂経緯の参照用です。</p>
+    <section class="guideline-list" aria-label="胆膵領域ガイドライン一覧">
+      <details class="guideline-group" aria-labelledby="acute-pancreatitis-guidelines">
+        <summary><h2 id="acute-pancreatitis-guidelines">急性膵炎 / Acute Pancreatitis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">急性膵炎の疼痛管理：欧州合同ガイドライン</div><div class="guideline-meta"><span>欧州</span><span>2026</span><span>UEG / EPC ほか</span><span>United European Gastroenterol J</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/42299777/" target="_blank" rel="noopener" aria-label="急性膵炎の疼痛管理：欧州合同ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">急性膵炎診療ガイドライン（2025年改訂版）：IAP</div><div class="guideline-meta"><span>国際</span><span>2025</span><span>IAP / APA / EPC / IPC / JPS</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://doi.org/10.1016/j.pan.2025.04.020" target="_blank" rel="noopener" aria-label="急性膵炎診療ガイドライン（2025年改訂版）：IAPを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">急性膵炎の診療：ACG</div><div class="guideline-meta"><span>米国</span><span>2024</span><span>ACG</span><span>Am J Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://doi.org/10.14309/ajg.0000000000002645" target="_blank" rel="noopener" aria-label="急性膵炎の診療：ACGを開く" title="急性膵炎の診療：ACGを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-kr"/></svg></span><div><div class="guideline-title">急性膵炎診療ガイドライン（改訂版）：KPBA</div><div class="guideline-meta"><span>韓国</span><span>2023</span><span>KPBA</span><span>Gut Liver</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/35975642/" target="_blank" rel="noopener" aria-label="急性膵炎診療ガイドライン（改訂版）：KPBAを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-fr"/></svg></span><div><div class="guideline-title">成人の重症急性膵炎の管理（2021年版）：SFAR</div><div class="guideline-meta"><span>フランス</span><span>2022</span><span>SFAR ほか</span><span>Anaesth Crit Care Pain Med</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/35636304/" target="_blank" rel="noopener" aria-label="成人の重症急性膵炎の管理（2021年版）：SFARを開く" title="成人の重症急性膵炎の管理（2021年版）：SFARを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">急性膵炎診療ガイドライン2021（第5版）</div><div class="guideline-meta"><span>日本</span><span>2021</span><span>日本膵臓学会</span><span>金原出版</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/APCGL2010/APCGL2021.pdf" target="_blank" rel="noopener" aria-label="急性膵炎診療ガイドライン2021（第5版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-cn"/></svg></span><div><div class="guideline-title">中国の急性膵炎診療ガイドライン（2021年版）</div><div class="guideline-meta"><span>中国</span><span>2021</span><span>Chinese Pancreatic Surgery Association</span><span>Chinese Journal of Surgery</span></div></div><a class="guideline-link-icon" href="https://doi.org/10.3760/cma.j.cn112139-20210416-00172" target="_blank" rel="noopener" aria-label="中国の急性膵炎診療ガイドライン（2021年版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">重症急性膵炎の管理：WSES</div><div class="guideline-meta"><span>国際</span><span>2019</span><span>WSES</span><span>World J Emerg Surg</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/31210778/" target="_blank" rel="noopener" aria-label="重症急性膵炎の管理：WSESを開く" title="重症急性膵炎の管理：WSESを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">急性膵炎の初期対応：AGA</div><div class="guideline-meta"><span>米国</span><span>2018</span><span>AGA</span><span>Gastroenterology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/29409760/" target="_blank" rel="noopener" aria-label="急性膵炎の初期対応：AGAを開く" title="急性膵炎の初期対応：AGAを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-gb"/></svg></span><div><div class="guideline-title">急性・慢性膵炎の診療：NICE NG104</div><div class="guideline-meta"><span>英国</span><span>2018</span><span>NICE</span><span>NICE Guideline NG104</span></div></div><a class="guideline-link-icon" href="https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453" target="_blank" rel="noopener" aria-label="急性・慢性膵炎の診療：NICE NG104を開く" title="急性・慢性膵炎の診療：NICE NG104を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">急性膵炎の分類と定義（2012年改訂アトランタ分類）</div><div class="guideline-meta"><span>国際</span><span>2013</span><span>Acute Pancreatitis Classification Working Group</span><span>Gut</span></div></div><a class="guideline-link-icon" href="https://gut.bmj.com/content/62/1/102" target="_blank" rel="noopener" aria-label="急性膵炎の分類と定義（2012年改訂アトランタ分類）を開く" title="急性膵炎の分類と定義（2012年改訂アトランタ分類）を開く">↗</a></li>
+        </ul>
+      </details>
+      <details class="guideline-group" aria-labelledby="pep-guidelines">
+        <summary><h2 id="pep-guidelines">ERCP後膵炎 / Post-ERCP Pancreatitis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">ERCP後膵炎ガイドライン2023（英語版）</div><div class="guideline-meta"><span>日本</span><span>2025</span><span>日本膵臓学会</span><span>J Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/40132896/" target="_blank" rel="noopener" aria-label="ERCP後膵炎ガイドライン2023（英語版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-cn"/></svg></span><div><div class="guideline-title">日帰りERCPの管理に関する専門家コンセンサス</div><div class="guideline-meta"><span>中国</span><span>2025</span><span>中国医師協会ほか</span><span>中华消化外科杂志</span></div></div><a class="guideline-link-icon" href="https://doi.org/10.3760/cma.j.cn115610-20241217-00562" target="_blank" rel="noopener" aria-label="日帰りERCPの管理に関する専門家コンセンサスを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">ERCP後膵炎ガイドライン2023（日本語全文PDF）</div><div class="guideline-meta"><span>日本</span><span>2024</span><span>日本膵臓学会</span><span>膵臓</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/pdf/250108/file2.pdf" target="_blank" rel="noopener" aria-label="ERCP後膵炎ガイドライン2023（日本語全文PDF）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">ERCP後膵炎（PEP）の予防：ASGE</div><div class="guideline-meta"><span>米国</span><span>2023</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/36517310/" target="_blank" rel="noopener" aria-label="ERCP後膵炎（PEP）の予防：ASGEを開く" title="ASGE 2023年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">急性膵炎診療ガイドライン 第VII章：ERCP後膵炎</div><div class="guideline-meta"><span>日本</span><span>2021</span><span>急性膵炎診療ガイドライン改訂出版委員会</span><span>金原出版</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/APCGL2010/APCGL2021.pdf#page=190" target="_blank" rel="noopener" aria-label="急性膵炎診療ガイドライン 第VII章：ERCP後膵炎を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">ERCP関連偶発症の予防と管理：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2020</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/31863440/" target="_blank" rel="noopener" aria-label="ERCP関連偶発症の予防と管理：ESGEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-cn"/></svg></span><div><div class="guideline-title">中国ERCP診療ガイドライン</div><div class="guideline-meta"><span>中国</span><span>2018</span><span>中華医学会消化器内視鏡学分会ほか</span><span>中华内科杂志</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/30392234/" target="_blank" rel="noopener" aria-label="中国ERCP診療ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-cn"/></svg></span><div><div class="guideline-title">ERCP周術期の薬物療法に関する専門家コンセンサス</div><div class="guideline-meta"><span>中国</span><span>2018</span><span>中国医師協会</span><span>中华消化内镜杂志</span></div></div><a class="guideline-link-icon" href="https://cmab.yiigle.com/uploads/guide_html/ERCP%E5%9B%B4%E6%89%8B%E6%9C%AF%E6%9C%9F%E7%94%A8%E8%8D%AF%E4%B8%93%E5%AE%B6%E5%85%B1%E8%AF%86%E6%84%8F%E8%A7%81.html" target="_blank" rel="noopener" aria-label="ERCP周術期の薬物療法に関する専門家コンセンサスを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-kr"/></svg></span><div><div class="guideline-title">ERCP後膵炎の予防と管理（総説）</div><div class="guideline-meta"><span>韓国</span><span>2016</span><span>KPBA</span><span>Korean J Pancreas Biliary Tract</span></div></div><a class="guideline-link-icon" href="https://doi.org/10.15279/kpba.2016.21.2.68" target="_blank" rel="noopener" aria-label="ERCP後膵炎の予防と管理（総説）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">ERCP後膵炎ガイドライン2015（日本語全文PDF）</div><div class="guideline-meta"><span>日本</span><span>2015</span><span>厚生労働省研究班 / 日本膵臓学会</span><span>膵臓</span></div></div><a class="guideline-link-icon" href="https://www.jstage.jst.go.jp/article/suizo/30/4/30_539/_pdf" target="_blank" rel="noopener" aria-label="ERCP後膵炎ガイドライン2015（日本語全文PDF）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">ERCP後膵炎の予防（2014年改訂版）：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2014</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/25148137/" target="_blank" rel="noopener" aria-label="ERCP後膵炎の予防（2014年改訂版）：ESGEを開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="chronic-pancreatitis-guidelines">
+        <summary><h2 id="chronic-pancreatitis-guidelines">慢性膵炎 / Chronic Pancreatitis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">慢性膵炎の画像診断適正基準：ACR</div><div class="guideline-meta"><span>米国</span><span>2026</span><span>ACR</span><span>J Am Coll Radiol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/41493264/" target="_blank" rel="noopener" aria-label="慢性膵炎の画像診断適正基準：ACRを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">慢性膵炎の内視鏡的管理：ASGE</div><div class="guideline-meta"><span>米国</span><span>2024</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/39115496/" target="_blank" rel="noopener" aria-label="慢性膵炎の内視鏡的管理：ASGEを開く" title="ASGE 2024年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">慢性膵炎診療ガイドライン2021（英語版）</div><div class="guideline-meta"><span>日本</span><span>2022</span><span>日本消化器病学会</span><span>J Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/35994093/" target="_blank" rel="noopener" aria-label="慢性膵炎診療ガイドライン2021（英語版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-de"/></svg></span><div><div class="guideline-title">膵炎のS3ガイドライン（2021年改訂版）：DGVS</div><div class="guideline-meta"><span>ドイツ</span><span>2022</span><span>DGVS</span><span>Z Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/35263785/" target="_blank" rel="noopener" aria-label="膵炎のS3ガイドライン（2021年改訂版）：DGVSを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">慢性膵炎診療ガイドライン2021（改訂第3版）</div><div class="guideline-meta"><span>日本</span><span>2021</span><span>日本消化器病学会</span><span>日本語版PDF</span></div></div><a class="guideline-link-icon" href="https://www.jsge.or.jp/committees/guideline/guideline/pdf/manseisuien_2021.pdf" target="_blank" rel="noopener" aria-label="慢性膵炎診療ガイドライン2021（日本語版PDF）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">慢性膵炎の診療：ACG</div><div class="guideline-meta"><span>米国</span><span>2020</span><span>ACG</span><span>Am J Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/32022720/" target="_blank" rel="noopener" aria-label="慢性膵炎の診療：ACGを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">慢性膵炎のリスク因子に関する国際コンセンサス</div><div class="guideline-meta"><span>国際</span><span>2020</span><span>IAP / APA / JPS / EPC</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/32376198/" target="_blank" rel="noopener" aria-label="慢性膵炎のリスク因子に関する国際コンセンサスを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">慢性膵炎における診断的EUSの役割に関する国際コンセンサス</div><div class="guideline-meta"><span>国際</span><span>2020</span><span>IAP / APA / JPS / EPC</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/32631791/" target="_blank" rel="noopener" aria-label="慢性膵炎における診断的EUSの役割に関する国際コンセンサスを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">慢性膵炎の内視鏡治療（2018年改訂版）：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2019</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://www.esge.com/assets/downloads/pdfs/guidelines/2018_a_0822_0832.pdf" target="_blank" rel="noopener" aria-label="慢性膵炎の内視鏡治療（2018年改訂版）：ESGEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">早期慢性膵炎に関する国際コンセンサス</div><div class="guideline-meta"><span>国際</span><span>2018</span><span>IAP / APA / JPS / PancreasFest / EPC</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/29793839/" target="_blank" rel="noopener" aria-label="早期慢性膵炎に関する国際コンセンサスを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-cn"/></svg></span><div><div class="guideline-title">慢性膵炎の診断と治療（広州改訂版）</div><div class="guideline-meta"><span>中国</span><span>2018</span><span>中国医師協会膵臓病専門委員会</span><span>中华消化内镜杂志</span></div></div><a class="guideline-link-icon" href="https://zhxhnjzz.ijournals.cn/zhxhnjzz/Article/abstract/NJ181065" target="_blank" rel="noopener" aria-label="慢性膵炎の診断と治療（広州改訂版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-gb"/></svg></span><div><div class="guideline-title">急性・慢性膵炎の診療：NICE NG104</div><div class="guideline-meta"><span>英国</span><span>2018</span><span>NICE</span><span>NICE Guideline NG104</span></div></div><a class="guideline-link-icon" href="https://www.nice.org.uk/guidance/ng104/resources/pancreatitis-pdf-66141537952453" target="_blank" rel="noopener" aria-label="急性・慢性膵炎の診療：NICE NG104を開く" title="急性・慢性膵炎の診療：NICE NG104を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-pl"/></svg></span><div><div class="guideline-title">慢性膵炎の診断と治療に関する合同推奨</div><div class="guideline-meta"><span>ポーランド</span><span>2018</span><span>ポーランド消化器病学会 / ポーランド膵臓クラブ</span><span>Prz Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6173070/" target="_blank" rel="noopener" aria-label="慢性膵炎の診断と治療に関する合同推奨を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">慢性膵炎の診断と治療（HaPanEU）：UEG</div><div class="guideline-meta"><span>欧州</span><span>2017</span><span>UEG</span><span>United European Gastroenterol J</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/28344786/" target="_blank" rel="noopener" aria-label="慢性膵炎の診断と治療（HaPanEU）：UEGを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">膵外分泌不全の管理（2015年オンライン公開）：APC</div><div class="guideline-meta"><span>豪州・ニュージーランド</span><span>2016</span><span>APC</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/26775768/" target="_blank" rel="noopener" aria-label="膵外分泌不全の管理（2015年オンライン公開）：APCを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-es"/></svg></span><div><div class="guideline-title">慢性膵炎の診断と治療（第1部：診断）：CPE</div><div class="guideline-meta"><span>スペイン</span><span>2013</span><span>CPE</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/23395564/" target="_blank" rel="noopener" aria-label="慢性膵炎の診断と治療（第1部：診断）：CPEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-es"/></svg></span><div><div class="guideline-title">慢性膵炎の診断と治療（第2部：治療）：CPE</div><div class="guideline-meta"><span>スペイン</span><span>2013</span><span>CPE</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/23395565/" target="_blank" rel="noopener" aria-label="慢性膵炎の診断と治療（第2部：治療）：CPEを開く">↗</a></li>
+        </ul>
+      </details>
+      <details class="guideline-group" aria-labelledby="pei-guidelines">
+        <summary><h2 id="pei-guidelines">膵外分泌不全 / Pancreatic Exocrine Insufficiency</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">膵外分泌不全（PEI）の診断と治療：欧州合同ガイドライン</div><div class="guideline-meta"><span>欧州</span><span>2025</span><span>UEG / EPC / ESPEN ほか</span><span>United European Gastroenterol J</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/39639485/" target="_blank" rel="noopener" aria-label="膵外分泌不全（PEI）の診断と治療：欧州合同ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">膵外分泌不全の管理（2015年オンライン公開）：APC</div><div class="guideline-meta"><span>豪州・ニュージーランド</span><span>2016</span><span>APC</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/26775768/" target="_blank" rel="noopener" aria-label="膵外分泌不全の管理（2015年オンライン公開）：APCを開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="pediatric-pancreatitis-guidelines">
+        <summary><h2 id="pediatric-pancreatitis-guidelines">小児膵炎 / Pediatric Pancreatitis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">小児膵炎の管理：EPC／HPSG</div><div class="guideline-meta"><span>欧州</span><span>2018</span><span>EPC / HPSG</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/29398347/" target="_blank" rel="noopener" aria-label="小児膵炎の管理：EPC／HPSGを開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="pancreatic-cystic-neoplasms-guidelines">
+        <summary><h2 id="pancreatic-cystic-neoplasms-guidelines">IPMN・膵嚢胞 / IPMN and Pancreatic Cysts</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">高齢者の膵嚢胞・肝細胞癌サーベイランス（専門レビュー、オンライン公開）：AGA</div><div class="guideline-meta"><span>米国</span><span>2026</span><span>AGA</span><span>Clin Gastroenterol Hepatol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/42820904/" target="_blank" rel="noopener" aria-label="高齢者の膵嚢胞・肝細胞癌サーベイランス（専門レビュー、オンライン公開）：AGAを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">IPMNの管理：国際京都ガイドライン</div><div class="guideline-meta"><span>国際</span><span>2024</span><span>IAP</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/38182527/" target="_blank" rel="noopener" aria-label="IPMNの管理：国際京都ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">膵嚢胞性腫瘍の診療：欧州合同ガイドライン</div><div class="guideline-meta"><span>欧州</span><span>2018</span><span>European Study Group on Cystic Tumours of the Pancreas</span><span>Gut</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/29574408/" target="_blank" rel="noopener" aria-label="膵嚢胞性腫瘍の診療：欧州合同ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">膵嚢胞の診断と管理：ACG</div><div class="guideline-meta"><span>米国</span><span>2018</span><span>ACG</span><span>Am J Gastroenterol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/29485131/" target="_blank" rel="noopener" aria-label="膵嚢胞の診断と管理：ACGを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">IPMNの管理：国際福岡ガイドライン（改訂版）</div><div class="guideline-meta"><span>国際</span><span>2017</span><span>IAP</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/28735806/" target="_blank" rel="noopener" aria-label="IPMNの管理：国際福岡ガイドライン（改訂版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">偶発的に発見された膵嚢胞の管理（白書）：ACR</div><div class="guideline-meta"><span>米国</span><span>2017</span><span>ACR</span><span>J Am Coll Radiol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/28533111/" target="_blank" rel="noopener" aria-label="偶発的に発見された膵嚢胞の管理（白書）：ACRを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">膵嚢胞性腫瘍の診断と治療における内視鏡の役割：ASGE</div><div class="guideline-meta"><span>米国</span><span>2016</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/27206409/" target="_blank" rel="noopener" aria-label="膵嚢胞性腫瘍の診断と治療における内視鏡の役割：ASGEを開く" title="ASGE 2016年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">無症状の腫瘍性膵嚢胞の診断と管理：AGA</div><div class="guideline-meta"><span>米国</span><span>2015</span><span>AGA</span><span>Gastroenterology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/25805375/" target="_blank" rel="noopener" aria-label="無症状の腫瘍性膵嚢胞の診断と管理：AGAを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">IPMN・MCNの管理：国際福岡ガイドライン</div><div class="guideline-meta"><span>国際</span><span>2012</span><span>IAP</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/22687371/" target="_blank" rel="noopener" aria-label="IPMN・MCNの管理：国際福岡ガイドラインを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">IPMN・MCNの管理：国際仙台ガイドライン</div><div class="guideline-meta"><span>国際</span><span>2006</span><span>IAP</span><span>Pancreatology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/16327281/" target="_blank" rel="noopener" aria-label="IPMN・MCNの管理：国際仙台ガイドラインを開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="pancreatic-cancer-guidelines">
+        <summary><h2 id="pancreatic-cancer-guidelines">膵癌 / Pancreatic Cancer</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドライン2025年版（RA1の一部改訂）</div><div class="guideline-meta"><span>日本</span><span>2026</span><span>日本膵臓学会</span><span>改訂資料PDF</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/pdf/guide2025_P174-177.pdf" target="_blank" rel="noopener" aria-label="膵癌診療ガイドライン2025年版（RA1の一部改訂）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドライン2025年版（英語版サマリー）</div><div class="guideline-meta"><span>日本</span><span>2026</span><span>日本膵臓学会</span><span>Pancreas</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/41342569/" target="_blank" rel="noopener" aria-label="膵癌診療ガイドライン2025年版（英語版サマリー）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドライン2025年版（第7版）</div><div class="guideline-meta"><span>日本</span><span>2025</span><span>日本膵臓学会</span><span>金原出版</span></div></div><a class="guideline-link-icon" href="https://www.kanehara-shuppan.co.jp/books/detail.html?isbn=9784307205009" target="_blank" rel="noopener" aria-label="膵癌診療ガイドライン2025年版（第7版）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">転移性膵癌の治療（迅速改訂版）：ESMO</div><div class="guideline-meta"><span>欧州</span><span>2025</span><span>ESMO</span><span>ESMO Open</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/40287191/" target="_blank" rel="noopener" aria-label="転移性膵癌の治療（迅速改訂版）：ESMOを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドライン2022年版（英語版サマリー）</div><div class="guideline-meta"><span>日本</span><span>2023</span><span>日本膵臓学会</span><span>Int J Clin Oncol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/36920680/" target="_blank" rel="noopener" aria-label="膵癌診療ガイドライン2022年版（英語版サマリー）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">膵癌の診断・治療・フォローアップ：ESMO</div><div class="guideline-meta"><span>欧州</span><span>2023</span><span>ESMO</span><span>Ann Oncol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/37678671/" target="_blank" rel="noopener" aria-label="膵癌の診断・治療・フォローアップ：ESMOを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドライン2022年版（日本語全文PDF）</div><div class="guideline-meta"><span>日本</span><span>2022</span><span>日本膵臓学会</span><span>金原出版</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/pdf/pancreatic_cancer_cpg-2022.pdf" target="_blank" rel="noopener" aria-label="膵癌診療ガイドライン2022年版（日本語全文PDF）を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">転移性膵癌の治療：ASCO</div><div class="guideline-meta"><span>米国</span><span>2020</span><span>ASCO</span><span>J Clin Oncol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/32755482/" target="_blank" rel="noopener" aria-label="転移性膵癌の治療：ASCOを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">高リスク者の膵癌スクリーニング（専門レビュー）：AGA</div><div class="guideline-meta"><span>米国</span><span>2020</span><span>AGA</span><span>Gastroenterology</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/32416142/" target="_blank" rel="noopener" aria-label="高リスク者の膵癌スクリーニング（専門レビュー）：AGAを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">根治を目指せる膵腺癌の治療：ASCO</div><div class="guideline-meta"><span>米国</span><span>2019</span><span>ASCO</span><span>J Clin Oncol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/31180816/" target="_blank" rel="noopener" aria-label="根治を目指せる膵腺癌の治療：ASCOを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">悪性胆道閉塞を含む胆道ステントの適応と選択：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2018</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/30086596/" target="_blank" rel="noopener" aria-label="悪性胆道閉塞を含む胆道ステントの適応と選択：ESGEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">局所進行切除不能膵癌の治療：ASCO</div><div class="guideline-meta"><span>米国</span><span>2016</span><span>ASCO</span><span>J Clin Oncol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/27247216/" target="_blank" rel="noopener" aria-label="局所進行切除不能膵癌の治療：ASCOを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">膵腺癌（Pancreatic Adenocarcinoma）：NCCN 癌種別一覧</div><div class="guideline-meta"><span>米国</span><span>随時更新</span><span>NCCN</span><span>公式サイト</span></div></div><a class="guideline-link-icon" href="https://www.nccn.org/guidelines/category_1" target="_blank" rel="noopener" aria-label="膵腺癌（Pancreatic Adenocarcinoma）：NCCN 癌種別一覧を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">膵癌診療ガイドラインの詳細資料・改訂情報</div><div class="guideline-meta"><span>日本</span><span>随時更新</span><span>日本膵臓学会</span><span>学会サイト</span></div></div><a class="guideline-link-icon" href="https://www.suizou.org/gaiyo/guide.htm" target="_blank" rel="noopener" aria-label="膵癌診療ガイドラインの詳細資料・改訂情報を開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="acute-cholangitis-guidelines">
+        <summary><h2 id="acute-cholangitis-guidelines">急性胆管炎 / Acute Cholangitis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">急性胆管炎の管理：ASGE</div><div class="guideline-meta"><span>米国</span><span>2021</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/34023065/" target="_blank" rel="noopener" aria-label="急性胆管炎の管理：ASGEを開く" title="ASGE 2021年の資料を開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="choledocholithiasis-guidelines">
+        <summary><h2 id="choledocholithiasis-guidelines">総胆管結石 / Choledocholithiasis</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">総胆管結石の評価と管理における内視鏡の役割：ASGE</div><div class="guideline-meta"><span>米国</span><span>2019</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/30979521/" target="_blank" rel="noopener" aria-label="総胆管結石の評価と管理における内視鏡の役割：ASGEを開く" title="ASGE 2019年の資料を開く">↗</a></li>
+        </ul>
+      </details>
+
+      <details class="guideline-group" aria-labelledby="biliary-stricture-guidelines">
+        <summary><h2 id="biliary-stricture-guidelines">胆管狭窄 / Biliary Stricture</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">胆管狭窄の管理：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2026</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://www.thieme-connect.de/products/ejournals/pdf/10.1055/a-2921-6492.pdf" target="_blank" rel="noopener" aria-label="胆管狭窄の管理：ESGEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">胆管狭窄の診断：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2025</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/39689874/" target="_blank" rel="noopener" aria-label="胆管狭窄の診断：ESGEを開く" title="ESGE 2025年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">原因不明の胆管狭窄における悪性疾患の内視鏡診断：ASGE</div><div class="guideline-meta"><span>米国</span><span>2023</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/37307900/" target="_blank" rel="noopener" aria-label="原因不明の胆管狭窄における悪性疾患の内視鏡診断：ASGEを開く" title="ASGE 2023年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">胆道ステントの適応・選択・成績（2017年改訂版）：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2018</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/30086596/" target="_blank" rel="noopener" aria-label="胆道ステントの適応・選択・成績（2017年改訂版）：ESGEを開く" title="ESGE 2018年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">胆道ステントの適応・選択・成績（2012年版）：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2012</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/22297801/" target="_blank" rel="noopener" aria-label="胆道ステントの適応・選択・成績（2012年版）：ESGEを開く" title="ESGE 2012年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">日本胆道学会のガイドライン一覧</div><div class="guideline-meta"><span>日本</span><span>随時更新</span><span>日本胆道学会</span><span>学会サイト</span></div></div><a class="guideline-link-icon" href="https://www.tando.gr.jp/guideline/" target="_blank" rel="noopener" aria-label="日本胆道学会ガイドライン一覧を開く">↗</a></li>
+        </ul>
+      </details>
+      <details class="guideline-group" aria-labelledby="cholangiocarcinoma-guidelines">
+        <summary><h2 id="cholangiocarcinoma-guidelines">胆管癌 / Cholangiocarcinoma</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">胆道癌診療ガイドライン（改訂第4版）</div><div class="guideline-meta"><span>日本</span><span>2025</span><span>日本肝胆膵外科学会</span><span>医学図書出版</span></div></div><a class="guideline-link-icon" href="https://www.jshbps.jp/modules/publications/index.php?content_id=8" target="_blank" rel="noopener" aria-label="胆道癌診療ガイドライン（改訂第4版）を開く" title="日本肝胆膵外科学会 2025年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">肝外胆管癌の診療：EASL</div><div class="guideline-meta"><span>欧州</span><span>2025</span><span>EASL</span><span>J Hepatol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/40348685/" target="_blank" rel="noopener" aria-label="肝外胆管癌の診療：EASLを開く" title="EASL 2025年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">胆道疾患に対する治療的EUS（悪性胆道閉塞を含む）：ASGE</div><div class="guideline-meta"><span>米国</span><span>2024</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/39078360/" target="_blank" rel="noopener" aria-label="胆道疾患に対する治療的EUS（悪性胆道閉塞を含む）：ASGEを開く" title="ASGE 2024年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-world"/></svg></span><div><div class="guideline-title">肝内胆管癌の診療：EASL／ILCA</div><div class="guideline-meta"><span>国際</span><span>2023</span><span>EASL / ILCA</span><span>J Hepatol</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/37084797/" target="_blank" rel="noopener" aria-label="肝内胆管癌の診療：EASL／ILCAを開く" title="EASL / ILCA 2023年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">治療的EUS（悪性胆道閉塞に対するドレナージを含む）：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2022</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/34937098/" target="_blank" rel="noopener" aria-label="治療的EUS（悪性胆道閉塞に対するドレナージを含む）：ESGEを開く" title="ESGE 2022年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">悪性肝門部胆道閉塞の内視鏡的管理：ASGE</div><div class="guideline-meta"><span>米国</span><span>2021</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/34023067/" target="_blank" rel="noopener" aria-label="悪性肝門部胆道閉塞の内視鏡的管理：ASGEを開く" title="ASGE 2021年の資料を開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-us"/></svg></span><div><div class="guideline-title">胆道腫瘍の評価と治療における内視鏡の役割：ASGE</div><div class="guideline-meta"><span>米国</span><span>2013</span><span>ASGE</span><span>Gastrointestinal Endoscopy</span></div></div><a class="guideline-link-icon" href="https://pubmed.ncbi.nlm.nih.gov/23219047/" target="_blank" rel="noopener" aria-label="胆道腫瘍の評価と治療における内視鏡の役割：ASGEを開く" title="ASGE 2013年の資料を開く">↗</a></li>
+        </ul>
+      </details>
+      <details class="guideline-group" aria-labelledby="ampullary-tumor-guidelines">
+        <summary><h2 id="ampullary-tumor-guidelines">十二指腸乳頭部腫瘍 / Ampullary Tumors</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-eu"/></svg></span><div><div class="guideline-title">十二指腸乳頭部腫瘍の内視鏡的管理：ESGE</div><div class="guideline-meta"><span>欧州</span><span>2021</span><span>ESGE</span><span>Endoscopy</span></div></div><a class="guideline-link-icon" href="https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1397_3198.pdf" target="_blank" rel="noopener" aria-label="十二指腸乳頭部腫瘍の内視鏡的管理：ESGEを開く">↗</a></li>
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">内視鏡的乳頭切除術（EP）診療ガイドライン</div><div class="guideline-meta"><span>日本</span><span>2021</span><span>日本消化器内視鏡学会</span><span>Gastroenterological Endoscopy</span></div></div><a class="guideline-link-icon" href="https://www.jstage.jst.go.jp/article/gee/63/4/63_451/_html/-char/ja" target="_blank" rel="noopener" aria-label="日本消化器内視鏡学会EPガイドラインを開く">↗</a></li>
+        </ul>
+      </details>
+      <details class="guideline-group" aria-labelledby="nonampullary-tumor-guidelines">
+        <summary><h2 id="nonampullary-tumor-guidelines">非乳頭部十二指腸腫瘍 / Nonampullary Duodenal Tumors</h2></summary>
+        <ul class="guideline-links">
+          <li><span class="flag" aria-hidden="true"><svg viewBox="0 0 60 40"><use href="#flag-jp"/></svg></span><div><div class="guideline-title">非乳頭部十二指腸腫瘍に対する内視鏡診療ガイドライン</div><div class="guideline-meta"><span>日本</span><span>2026</span><span>日本消化器内視鏡学会</span><span>Gastroenterological Endoscopy</span></div></div><a class="guideline-link-icon" href="https://www.jges.net/content/guideline" target="_blank" rel="noopener" aria-label="日本消化器内視鏡学会ガイドライン一覧を開く">↗</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <script src="../script.js?v=20261218-1"></script>
+</body>
+</html>
