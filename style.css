@@ -272,7 +272,7 @@ p {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
-  main > .section {
+  main > .section, main > #home {
     grid-column: 1 / -1;
   }
 
@@ -375,6 +375,35 @@ p {
 
   main > .whats-new { justify-self: end; }
   main > #publications { justify-self: start; }
+}
+
+#home { scroll-margin-top: 200px; }
+.new-year {
+  background: #fff;
+  border-bottom: 1px solid #dfc28b;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  color: #172f48;
+}
+.new-year .container {
+  display: grid;
+  grid-template-columns: 54% 46%;
+  align-items: center;
+}
+.new-year-message { padding: 16px 0; }
+.new-year h2 { margin: 0; font-size: 28px; color: #a62b1d; }
+.new-year p { margin: 6px 0 0; font-size: 15px; line-height: 1.65; color: inherit; text-wrap: pretty; }
+.new-year .new-year-signature { font-weight: bold; font-size: 14px; }
+.new-year img {
+  width: 100%;
+  height: auto;
+  transform: translateY(-6%);
+}
+@media (max-width: 800px) {
+  .new-year .container { display: flex; flex-direction: column; }
+  .new-year-message { max-width: 490px; padding: 14px 0 0; }
+  .new-year h2 { font-size: 22px; text-align: center; }
+  .new-year p { font-size: 14px; }
+  .new-year img { max-width: 330px; }
 }
 
 /* Keep the home hero compact and let the background illustration breathe. */

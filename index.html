@@ -18,7 +18,7 @@
   <meta property="og:description" content="胆膵、ERCP、EUS、胆膵内視鏡に関心のある医師・医学生・研究者向けに、見学、研修、臨床研究に関する情報を掲載しています。">
   <meta property="og:image" content="https://iwaiwa2007-cmyk.github.io/tokaihbp-hp/assets/hero-pancreas.jpeg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261227-30">
+  <link rel="stylesheet" href="style.css?v=20261227-32">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -139,7 +139,31 @@
   </header>
 
   <main>
-    <section id="home" class="hero section">
+    <div id="home">
+      <template id="new-year-template">
+        <section class="new-year" aria-labelledby="new-year-title">
+          <div class="container">
+            <div class="new-year-message">
+              <h2 id="new-year-title">年末年始のご挨拶</h2>
+              <p>日頃より温かいご支援を賜り、心より御礼申し上げます。<br>新しい一年が皆さまにとって健やかで実り多い年となりますようお祈り申し上げます。</p>
+              <p class="new-year-signature">東海大学医学部消化器内科 胆膵班一同</p>
+            </div>
+            <img src="assets/new-year-2027.jpg" width="1200" height="400" alt="富士山と松、紅梅のそばでほほえむ未年のひつじ">
+          </div>
+        </section>
+      </template>
+      <script>
+        {
+          const now = Date.now();
+          const season = now >= Date.parse('2026-12-26T00:00:00+09:00') &&
+                         now < Date.parse('2027-01-08T00:00:00+09:00');
+          if (season || location.hash === '#new-year-preview') {
+            const template = document.getElementById('new-year-template');
+            template.replaceWith(template.content);
+          }
+        }
+      </script>
+    <section class="hero section">
       <div class="hero-visual" aria-hidden="true">
         <div class="visual-grid">
           <span></span><span></span><span></span><span></span>
@@ -160,6 +184,7 @@
       </div>
     </section>
 
+    </div>
     <section class="whats-new section board-section">
       <div class="container">
         <div class="section-head">
